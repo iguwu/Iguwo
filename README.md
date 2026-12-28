@@ -15,7 +15,8 @@ Movies, shows, anime, live TV, sports, YouTube, Twitch, manga and your own video
 ### Watch
 
 - Movies, shows and anime, with a library, history and continue watching
-- YouTube, YouTube TV, Twitch, TikTok, Twitter and any site you add, with your sign-ins and last video remembered
+- **Ad-free YouTube and Twitch**, with ad blocking built in and already on
+- YouTube TV, TikTok, Twitter and any site you add, with your sign-ins and last video remembered
 - Your own videos, with thumbnails, chapters and playback speed
 - Any manga site you add, with a next chapter button when the site doesn't have one
 
