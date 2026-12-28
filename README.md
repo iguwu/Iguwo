@@ -37,6 +37,8 @@ Movies, shows, anime, live TV, sports, YouTube, Twitch, manga and your own video
 
 ### The player
 
+![A movie playing, with HDR, brightness, cast and volume controls](docs/img/player.png)
+
 - Watch 2 to 4 streams at once, rearrange them, and choose which ones you hear
 - **New:** Cast to a TV with Chromecast, and control it from the app
 - **New:** Download movies and shows, or copy their stream link
