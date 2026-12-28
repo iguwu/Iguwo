@@ -6,6 +6,8 @@ Movies, shows, anime, live TV, sports, YouTube, Twitch, manga and your own video
 
 **[Download the latest version](../../releases/latest)** · [Buy me a coffee](https://buymeacoffee.com/iguwo)
 
+> **Want to watch movies and shows?** You'll need to add your favorite add-on first, like the one for your debrid service. See [Install](#install) for how.
+
 ![Four videos playing at once in Iguwo Player](docs/img/multistream.png)
 
 ## Features
@@ -60,7 +62,8 @@ Movies, shows, anime, live TV, sports, YouTube, Twitch, manga and your own video
 
 1. Download the zip from [Releases](../../releases/latest) and unzip it anywhere.
 2. Open `Iguwo Player.exe`. Windows may ask you to confirm the first time.
-3. When a new version is out, an **Update now!** button shows up in the app. Your settings and sign-ins stay.
+3. To watch movies and shows, open **Add-ons** in the side menu, paste the link to your favorite add-on, like the one for your debrid service, and press **Add**.
+4. When a new version is out, an **Update now!** button shows up in the app. Your settings and sign-ins stay.
 
 YouTube TV and other protected services need a free one-time setup, which the app walks you through.
 
