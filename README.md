@@ -10,15 +10,42 @@ Movies, shows, anime, live TV, sports, YouTube, Twitch, manga and your own video
 
 ## Features
 
-- Watch 2 to 4 streams at once, rearrange them, and choose which ones you hear
-- YouTube, YouTube TV, Twitch, TikTok, Twitter and any site you add, with your sign-ins and last video remembered
-- Live scores, play by play and injuries for eleven leagues, plus your fantasy teams
-- Up to four games side by side, or mixed with streams
-- Your own videos, with thumbnails, chapters, playback speed, and picture and sound settings
-- Audio languages and subtitles, from inside the video, a file or an add-on
-- A mini player that stays on top and goes on any monitor
+### Watch
+
 - Movies, shows and anime, with a library, history and continue watching
+- YouTube, YouTube TV, Twitch, TikTok, Twitter and any site you add, with your sign-ins and last video remembered
+- Your own videos, with thumbnails, chapters and playback speed
 - Any manga site you add, with a next chapter button when the site doesn't have one
+
+### Live sports
+
+- Live scores and play by play for eleven leagues: NFL, NBA, MLB, NHL, WNBA, college football and basketball, MLS, Premier League, La Liga and Champions League
+- See the game as it happens, like where the ball is on the field and which shots went in
+- Follow your teams and get alerts when they start, score and finish
+- Up to four games side by side, or right next to a stream
+- Injury news in one place
+
+### Fantasy, live
+
+- Watch your players' stats update while they play
+- Link a Sleeper league with just your username, no password needed
+- Use another site? Sign in there and the app reads your team, or paste your roster in
+- Lineups stay up to date by themselves while Sports is open
+
+### The player
+
+- Watch 2 to 4 streams at once, rearrange them, and choose which ones you hear
+- **New:** Cast to a TV with Chromecast, and control it from the app
+- **New:** Download movies and shows, or copy their stream link
+- **New:** HDR and brightness controls right in the player
+- **New:** Louder volume, for videos that are too quiet
+- Skip intros, and go straight to the next episode
+- Audio languages and subtitles from the video, a file or an add-on, with their own delay, size and position
+- Smoother, a switch that lowers the quality of just the stream that's lagging
+- A mini player that stays on top and goes on any monitor
+
+### Make it yours
+
 - A side menu you can rearrange, rename and tidy up, with favorites
 - A calendar that connects to Trakt and Letterboxd, with new episode alerts, notes and backups
 - Dozens of themes, many of them animated, plus your own colors, fonts and backgrounds
